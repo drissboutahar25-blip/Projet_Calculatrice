@@ -25,4 +25,5 @@ if choix in ("1", "2", "3", "4", "5"):
     else:
         print("Resultat :", a ** b)
 else:
-    print("Choix invalide.")
+    print("Choix invalide.")*
+print("modulo: " ,a%b)    
